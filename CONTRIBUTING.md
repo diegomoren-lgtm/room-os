@@ -21,6 +21,13 @@ python -m unittest discover -s tests -v
 
 Create a branch, keep commits scoped and open a pull request against `main`.
 
+## Manual webcam compatibility testing
+
+Use the [webcam compatibility matrix](docs/WEBCAM_COMPATIBILITY_MATRIX.md) to
+test camera detection, preview, hand tracking, reconnection and shutdown on
+Windows. Submit only the completed text fields; do not attach camera captures,
+serial numbers or personal imagery.
+
 ## Architecture rules
 
 - Communicate across modules through the `EventBus`.
